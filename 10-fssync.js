@@ -1,0 +1,16 @@
+const {readFileSync, writeFileSync} = require(`fs`);
+
+//both are same
+// const fs = require('fs');
+// fs.readFileSync
+console.log('start')
+
+const first = readFileSync(`./content/First.txt`,`utf8`)
+const second = readFileSync(`./content/Second.txt`,`utf8`)
+
+console.log(first,second);
+
+//writeFileSync('./content/result-sync.txt', `here is the result : ${first}, ${second}`);
+writeFileSync('./content/result-sync.txt',`here is the result : ${first}, ${second}`,{flag:'a'})
+console.log('starting with next one')
+console.log('done with this task')
